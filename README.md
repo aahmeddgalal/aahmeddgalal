@@ -2,24 +2,24 @@
 
 Mostly goes with **Galileo** — a CS student based in Egypt.
 
-I’m currently studying Computer Science at MU, building a strong foundation in software engineering and mathematics.
+I’m currently studying Computer Science at MU, building a strong foundation in Software engineering, algorithms, data structures, and mathematics.
 
-I enjoy building real-world products and have worked on client projects, management systems, and healthcare-related software. My background in healthcare comes from studying Medicine for two years before transitioning to Computer Science.
+I’m passionate about competitive programming and problem solving, constantly working on improving my algorithmic thinking and tackling challenging problems. I’m also working towards competing in **ICPC** and growing as a competitive programmer.
 
 ---
 
 **Focus Areas**
-* Software Engineering & Mathematics
-* Building and scaling technology products
-* Exploring AI & game development
-* Problem solving & systems
-* Long-term goal: build a major tech company
+* Competitive Programming & Problem Solving
+* Algorithms & Data Structures
+* ICPC & Programming Contests
+* Mathematics & Computer Science Fundamentals
+* Long-term goal: compete at the highest level in competitive programming
 
 
-Outside of work, I’m fascinated by philosophy, astronomy and Physics. I also enjoy art, chess, reading, and creating content on <a href="https://youtube.com/@galileo.creats" target="_blank">YT</a>.
+Outside of code, I’m fascinated by philosophy, poetry and Physics. I also enjoy art, chess, reading, and creating content on <a href="https://youtube.com/@galileo.creats" target="_blank">YT</a>.
 
 
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/aahmeddgalal) [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/aahmeddgalal) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)](https://github.com/aahmeddgalal) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/aahmeddgalal) [![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/aahmeddgalal) [![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)](https://github.com/aahmeddgalal)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/aahmeddgalal) [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/aahmeddgalal) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/aahmeddgalal) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)](https://github.com/aahmeddgalal) 
 
 ---
 
