@@ -10,9 +10,8 @@ I’m passionate about competitive programming and problem solving, constantly w
 
 **Focus Areas**
 * Competitive Programming & Problem Solving
-* Algorithms & Data Structures
 * ICPC & Programming Contests
-* Mathematics & Computer Science Fundamentals
+* Software Engineering & Mathematics
 * Long-term goal: compete at the highest level in competitive programming
 
 
